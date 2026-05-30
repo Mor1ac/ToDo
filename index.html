@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="grid_container">
+      <div class="side-drawer" id="sideDrawer">
+        <div class="profile-section">
+          <img src="Images/avatar.svg" alt="Jane Doe" class="avatar" />
+          <h2 class="profile-name">Jane Doe</h2>
+          <p class="profile-email">janedoe@gmail.com</p>
+        </div>
+        <div class="drawer-divider"></div>
+        <nav class="drawer-nav">
+          <div class="drawer-item active">
+            <img
+              src="Images/list-todo.svg"
+              data-dark="Images/list-todo.svg"
+              data-light="Images/list-todo.svg"
+              class="theme-dependent-img"
+              alt=""
+            />
+            <span>My Tasks</span>
+          </div>
+          <div class="drawer-item">
+            <img
+              src="Images/settings-white.svg"
+              data-dark="Images/settings-white.svg"
+              data-light="Images/settings-black.svg"
+              class="theme-dependent-img"
+              alt=""
+            />
+            <span>Settings</span>
+          </div>
+        </nav>
+      </div>
+
+      <aside class="sidebar">
+        <div class="sidebar-top">
+          <div class="burger-menu">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+          </div>
+          <div class="divider"></div>
+          <div class="menu-item active">
+            <img src="Images/menu-white.svg" alt="" />
+          </div>
+          <div class="menu-item">
+            <img
+              src="Images/settings-white.svg"
+              data-dark="Images/settings-white.svg"
+              data-light="Images/settings-black.svg"
+              class="theme-dependent-img"
+              alt=""
+            />
+          </div>
+        </div>
+        <div class="theme-toggle">
+          <img
+            src="Images/sun-white.svg"
+            data-dark="Images/sun-white.svg"
+            data-light="Images/moon-black.svg"
+            id="theme__toggle"
+            class="theme-dependent-img"
+            alt=""
+          />
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <h1 class="name">My Tasks</h1>
+        <div class="input-wrapper">
+          <input
+            type="text"
+            id="todo-input"
+            placeholder="Type your task here.."
+          />
+          <button class="add-btn" id="add-btn">+ Add</button>
+          <button class="clear-btn" id="clear-btn">Clear all</button>
+        </div>
+
+        <div class="todo-filters-container">
+          <div class="filters">
+            <span class="filter-btn active" data-filter="all">All</span> |
+            <span class="filter-btn" data-filter="active">Active</span> |
+            <span class="filter-btn" data-filter="completed">Completed</span>
+          </div>
+          <div class="todo-counter" id="todo-counter">0 tasks left</div>
+        </div>
+
+        <ul class="todo-list" id="todo-list"></ul>
+        <div id="modal-cover">
+          <div id="modal-content">
+            <p id="modal-close">X</p>
+
+            <div class="modal-center">
+              <p class="modal-text">Отредактируй текст</p>
+              <input type="text" />
+              <p id="modal-save">Save</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="modal-cover-del">
+          <div id="modal-content-del">
+            <p id="modal-text-del">Вы уверены что хотите удалить всё?</p>
+            <div class="modal-center-del">
+              <p id="modal-cancel">Cancel</p>
+              <p id="modal-confirm">Confirm</p>
+            </div>
+          </div>
+        </div>
+        <div class="empty-state" id="empty-state">
+          <div class="empty-content">
+            <img
+              src="Images/selfie-white.svg"
+              data-dark="Images/selfie-white.svg"
+              data-light="Images/selfie-black.svg"
+              class="theme-dependent-img illustration"
+              alt=""
+            />
+            <p class="empty-text">
+              Empty as my motivation on Monday 😅. Let's start adding stuff!
+            </p>
+          </div>
+        </div>
+        <footer class="footer">
+          <p>© 2025</p>
+        </footer>
+      </main>
+    </div>
+    <div class="overlay" id="overlay"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
